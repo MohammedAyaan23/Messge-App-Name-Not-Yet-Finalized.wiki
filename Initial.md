@@ -1,0 +1,3 @@
+Welcome to the Messge-App-Name-Not-Yet-Finalized wiki!
+
+my first and foremost goal is to make the app working on the local and then on the cloud and for the cloud I think GCP or AWS would be better, but I did some research if I use GCP then every thin would give on the plate that means the message sending and recieving is internally managed by firestore so implementing the websocket is not required. Since I am learning Go as I build this project why not go to hard mode using AWS, well I have not figured it out already but I will do it. First working Backend and Frontend working on my machine 😊
